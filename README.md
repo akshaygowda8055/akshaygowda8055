@@ -1,5 +1,5 @@
 # 💫 About Me:
-Senior MIS Executive
+Senior MIS Executive ,Aspiring Data Analyst
 
 
 ## 🌐 Socials:
